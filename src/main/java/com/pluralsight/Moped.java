@@ -4,6 +4,12 @@ public class Moped extends Vehicle {
     private boolean hasBasket;
     private boolean hasHelmet;
 
+    public Moped(String color, int numberOfPassengers, int cargoCapacity, int fuelCapacity, int wheels, int speed, boolean hasLights, boolean hasBasket, boolean hasHelmet) {
+        super(color, numberOfPassengers, cargoCapacity, fuelCapacity, wheels, speed, hasLights);
+        this.hasBasket = hasBasket;
+        this.hasHelmet = hasHelmet;
+    }
+
     public boolean isHasBasket() {
         return hasBasket;
     }

@@ -9,6 +9,16 @@ public class Vehicle {
     protected int speed;
     protected boolean hasLights;
 
+    public Vehicle(String color, int numberOfPassengers, int cargoCapacity, int fuelCapacity, int wheels, int speed, boolean hasLights) {
+        this.color = color;
+        this.numberOfPassengers = numberOfPassengers;
+        this.cargoCapacity = cargoCapacity;
+        this.fuelCapacity = fuelCapacity;
+        this.wheels = wheels;
+        this.speed = speed;
+        this.hasLights = hasLights;
+    }
+
     public String getColor() {
         return color;
     }
